@@ -846,10 +846,10 @@
   resolved "https://registry.npmjs.org/@rushstack/eslint-patch/-/eslint-patch-1.10.5.tgz"
   integrity sha512-kkKUDVlII2DQiKy7UstOR1ErJP8kUKAQ4oa+SQtM0K+lPdmmjj0YnnxBgtTVYH7mUKtbsxeFC9y0AmK7Yb78/A==
 
-"@sensebox/flash-tool@^1.1.2":
-  version "1.1.2"
-  resolved "https://registry.yarnpkg.com/@sensebox/flash-tool/-/flash-tool-1.1.2.tgz#ae5613294178e23d0fb3545409b5eec574df513c"
-  integrity sha512-sytRLGCO0LyElcWTJo4f69yNjvh85bDlx8q9j5cduLlcJT2gpWOMsKDrQb1/uoYw7YNzVVH8f65EIgGyAlu66w==
+"@sensebox/flash-tool@^1.1.3":
+  version "1.1.3"
+  resolved "https://registry.yarnpkg.com/@sensebox/flash-tool/-/flash-tool-1.1.3.tgz#d7be69d57bc941a2ec0853ab5f2581652a2d7931"
+  integrity sha512-Ebm00zzzzTTSRaJUrKat26l5jM1ehDBa9gz2oUMLRH+/x0tUGGTZowKUDRgayKoaMFGB+e9oxEjeBG4lgP/3dA==
   dependencies:
     esptool-js "^0.6.0"
     prop-types "^15.8.1"
